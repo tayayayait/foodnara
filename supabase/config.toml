@@ -1,0 +1,4 @@
+project_id = "tfuhsxmqixwjydiunilr"
+
+[functions.fetch-food-safety-data]
+verify_jwt = true

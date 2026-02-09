@@ -1,0 +1,5 @@
+-- We can keep logs in 'runs' table (jsonb), but if we want a separate table for steps:
+-- Currently usage is just jsonb in runs. 
+-- Let's just strictly valid the 'runs' table structure.
+-- This file is just a placeholder or could range if we wanted detailed 'execution_logs' table separately.
+-- For now, we will stick to single table 'runs' with a jsonb column 'log_details'.
